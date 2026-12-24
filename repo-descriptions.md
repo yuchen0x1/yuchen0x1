@@ -1,6 +1,6 @@
 # 公开仓库索引
 
-截至 **2026-11-26**，个人账号有 **34 个公开仓库**：33 个项目（含 2 个 Fork）及本主页；另有 3 个项目已迁移到 `Indifference-Project` 组织并归档。本索引合计覆盖 37 个公开仓库。
+截至 **2026-11-26**，个人账号有 **35 个公开仓库**：34 个项目（含 2 个 Fork）及本主页；另有 3 个项目已迁移到 `Indifference-Project` 组织并归档。本索引合计覆盖 38 个公开仓库。
 
 状态依据 GitHub 的归档与 Fork 标记，主要语言为 GitHub 检测结果；功能与平台以各仓库当前 README 为准。
 
@@ -13,6 +13,7 @@
 | [**mind-bench**](https://github.com/yuchen0x1/mind-bench) | 本地 AI 模型评测工作台：多模型对比、规则评分、AI 裁判与评测报告 | `JavaScript` | 本地 Web | 未归档 |
 | [**PROJECT-NEXUS**](https://github.com/yuchen0x1/PROJECT-NEXUS) | Windows AI 仓库运营工作台：9 中心导航、仓库监控与受控自动运维；v2.1.1 为正式版 | `JavaScript` | Windows | 未归档 |
 | [**sub3api-relay**](https://github.com/yuchen0x1/sub3api-relay) | AI API 网关与管理平台：多供应商中转、账号调度、用量计费与运维监控 | `Go` | Web；附实验性桌面控制台 | 未归档 |
+| [**AutoCut-AI**](https://github.com/yuchen0x1/AutoCut-AI) | 本地优先的 Windows AI 视频剪辑工作站：PySide6 桌面端、命令行与 MCP 服务，FFmpeg 分析与渲染 | `Python` | Windows | 未归档 |
 
 ### 桌面与移动应用
 

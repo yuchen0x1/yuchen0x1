@@ -51,7 +51,7 @@
 
 ## <img src="./assets/mark.svg" width="10" height="10" alt="" /> 03 · PROJECTS
 
-截至 **2026-11-26**，个人账号有 **34 个公开仓库 · 33 个项目**（含 2 个 Fork）；另有 3 个已迁移到 `Indifference-Project` 组织的公开归档项目。本页索引共 **37 个公开仓库 · 36 个项目**，项目状态与主要语言按 GitHub 公开信息整理。
+截至 **2026-11-26**，个人账号有 **35 个公开仓库 · 34 个项目**（含 2 个 Fork）；另有 3 个已迁移到 `Indifference-Project` 组织的公开归档项目。本页索引共 **38 个公开仓库 · 37 个项目**，项目状态与主要语言按 GitHub 公开信息整理。
 
 ### <img src="./assets/mark.svg" width="8" height="8" alt="" /> AI 与智能工具
 
@@ -84,6 +84,12 @@
     <td valign="top"><a href="https://github.com/yuchen0x1/sub3api-relay"><b>sub3api-relay</b></a><br /><sub><a href="https://github.com/yuchen0x1/sub3api-relay/releases/latest">最新发行</a></sub></td>
     <td valign="top">AI API 网关与管理平台：多供应商中转、账号调度、用量计费与运维监控</td>
     <td valign="top"><code>Go</code></td>
+    <td valign="top" align="right">● 未归档</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/yuchen0x1/AutoCut-AI"><b>AutoCut-AI</b></a><br /><sub><a href="https://github.com/yuchen0x1/AutoCut-AI/releases/latest">最新发行</a></sub></td>
+    <td valign="top">本地优先的 Windows AI 视频剪辑工作站：PySide6 桌面端、命令行与 MCP 服务，FFmpeg 分析与渲染</td>
+    <td valign="top"><code>Python</code></td>
     <td valign="top" align="right">● 未归档</td>
   </tr>
 </table>
